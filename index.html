@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Caserito — Restaurante</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img src="logo.png" alt="El Caserito" class="logo">
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#desayunos">Desayunos</a></li>
+          <li><a href="#comidas">Comidas</a></li>
+          <li><a href="#postres">Postres</a></li>
+          <li><a href="#bebidas">Bebidas</a></li>
+          <li><a href="#infantil">Infantil</a></li>
+          <li><a href="#especiales">Especiales</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <img src="logo.png" alt="Logo El Caserito" class="hero-logo">
+        <h1>El Caserito</h1>
+        <p class="tagline">Comida casera, con sabor y corazón.</p>
+        <a class="btn" href="#especiales">Ver especiales</a>
+      </div>
+    </section>
+
+    <section id="desayunos" class="menu-section container">
+      <h2>Desayunos</h2>
+      <div class="grid">
+        <article class="menu-item">
+          <h3>Desayuno Tradicional</h3>
+          <p>Huevos al gusto, frijoles, tortillas y café.</p>
+        </article>
+        <article class="menu-item">
+          <h3>Avena con Frutas</h3>
+          <p>Avena caliente con frutas frescas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="comidas" class="menu-section container">
+      <h2>Comidas</h2>
+      <div class="grid">
+        <article class="menu-item">
+          <h3>Guisado del Día</h3>
+          <p>Hecho con ingredientes frescos y sazón casera.</p>
+        </article>
+        <article class="menu-item">
+          <h3>Pollo Rostizado</h3>
+          <p>Pollo marinado y asado al punto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="postres" class="menu-section container">
+      <h2>Postres</h2>
+      <div class="grid">
+        <article class="menu-item">
+          <h3>Flan Casero</h3>
+          <p>Receta tradicional, textura cremosa.</p>
+        </article>
+        <article class="menu-item">
+          <h3>Pastel de Zanahoria</h3>
+          <p>Con frosting suave y nuez.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="bebidas" class="menu-section container">
+      <h2>Bebidas</h2>
+      <div class="grid">
+        <article class="menu-item">
+          <h3>Aguas Frescas</h3>
+          <p>Horchata, Jamaica y limón.</p>
+        </article>
+        <article class="menu-item">
+          <h3>Café de Olla</h3>
+          <p>Endulzado ligeramente con canela.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="infantil" class="menu-section container">
+      <h2>Menú Infantil</h2>
+      <div class="grid">
+        <article class="menu-item">
+          <h3>Mini Hamburguesa</h3>
+          <p>Con papas al horno y jugo natural.</p>
+        </article>
+        <article class="menu-item">
+          <h3>Spaghetti</h3>
+          <p>Con salsa casera y queso.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="especiales" class="container specials">
+      <h2>Especiales</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Estofado de la Casa</h3>
+          <p>Carne cocida a fuego lento con verduras. Hecho con caldo reducido y especias tradicionales.</p>
+        </article>
+        <article class="card">
+          <h3>Potaje Caserito</h3>
+          <p>Guiso de la olla en cazuela, servido con arroz y tortillas recién hechas.</p>
+        </article>
+        <article class="card">
+          <h3>Tamal Especial</h3>
+          <p>Masa suave, relleno de pollo y salsa roja casera, envuelto en hoja de maíz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="container location">
+      <h2>Ubicación</h2>
+      <p>Estamos en tu colonia favorita — ven a visitarnos.</p>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps?q=restaurante&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <section id="comentarios" class="container comments">
+      <h2>Comentarios</h2>
+      <p>Déjanos tu opinión. (Formulario simulado — sin envío real)</p>
+      <form class="comment-form" onsubmit="event.preventDefault(); alert('Gracias por tu comentario (simulado).');">
+        <label>
+          Nombre
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Correo
+          <input type="email" name="email">
+        </label>
+        <label>
+          Comentario
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© El Caserito — Comida casera con cariño.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
